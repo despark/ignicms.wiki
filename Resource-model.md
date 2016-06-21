@@ -1,0 +1,1 @@
+The only things that you need to edit/add in the model class created by the CMS are the usual _fillable_ and _rules_ arrays. You can also set another array - _rulesUpdate_ that will be used only when you update a record.
