@@ -1,0 +1,3 @@
+TODO
+Polymorphic exact bindings... 
+https://laravel.com/docs/5.3/eloquent-relationships#polymorphic-relations
